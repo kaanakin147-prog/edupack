@@ -1,0 +1,22 @@
+name: Link bozuk veya süresi doldu
+description: Bir fırsat bağlantısını veya koşulunu bildirin.
+title: "[Link] "
+body:
+  - type: input
+    id: marka
+    attributes:
+      label: Marka veya fırsat
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Sorunlu bağlantı
+    validations:
+      required: true
+  - type: textarea
+    id: detay
+    attributes:
+      label: Detay
+    validations:
+      required: true

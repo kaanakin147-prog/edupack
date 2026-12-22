@@ -1,0 +1,16 @@
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const root = path.join(__dirname, '..');
+const dist = path.join(root, 'dist');
+execFileSync(process.execPath, [path.join(__dirname, 'validate-catalog.js')], { stdio: 'inherit' });
+fs.rmSync(dist, { recursive: true, force: true }); fs.mkdirSync(dist, { recursive: true });
+for (const name of ['index.html', 'style.css', 'app.js', 'data-adapter.js', 'favicon.svg', '404.html', 'robots.txt', 'sw.js', 'legal.html']) fs.copyFileSync(path.join(root, 'public', name), path.join(dist, name));
+fs.copyFileSync(path.join(root, 'data', 'catalog.json'), path.join(dist, 'catalog.json'));
+const repo = process.env.GITHUB_REPOSITORY || '';
+const [owner, repository] = repo.split('/');
+const repoUrl = owner && repository ? `https://github.com/${owner}/${repository}` : '';
+const siteUrl = owner && repository ? `https://${owner}.github.io/${repository.toLowerCase() === `${owner.toLowerCase()}.github.io` ? '' : `${repository}/`}` : 'https://example.github.io/edupack/';
+fs.writeFileSync(path.join(dist, 'config.js'), `window.EDUPACK_CONFIG=${JSON.stringify({ mode: 'static', repoUrl })};\n`);
+fs.writeFileSync(path.join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${siteUrl}</loc></url></urlset>\n`);
+console.log(`Statik çıktı hazır: ${dist}`);

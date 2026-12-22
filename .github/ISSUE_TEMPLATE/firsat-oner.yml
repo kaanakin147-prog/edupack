@@ -1,0 +1,24 @@
+name: Fırsat öner
+description: EduPack'e yeni bir öğrenci fırsatı önerin.
+title: "[Fırsat] "
+body:
+  - type: input
+    id: marka
+    attributes:
+      label: Marka
+      description: Fırsatı sunan marka.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Resmi bağlantı
+      description: Yalnızca resmi https bağlantısı.
+    validations:
+      required: true
+  - type: textarea
+    id: aciklama
+    attributes:
+      label: Türkçe açıklama
+    validations:
+      required: true
