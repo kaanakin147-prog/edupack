@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T11:26:09.720Z",
+  "updatedAt": "2026-12-31T11:44:57.292Z",
   "offers": [
     {
       "id": "github-student-pack",
@@ -14,7 +14,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "ok",
-      "last_checked_at": "2026-12-30T11:26:09.720Z",
+      "last_checked_at": "2026-12-31T11:44:57.292Z",
       "expired": false
     },
     {
@@ -29,7 +29,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "ok",
-      "last_checked_at": "2026-12-30T11:26:07.665Z",
+      "last_checked_at": "2026-12-31T11:44:55.522Z",
       "expired": false
     },
     {
@@ -44,7 +44,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.310Z",
+      "last_checked_at": "2026-12-31T11:44:55.307Z",
       "expired": false
     },
     {
@@ -59,7 +59,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.310Z",
+      "last_checked_at": "2026-12-31T11:44:55.308Z",
       "expired": false
     },
     {
@@ -74,7 +74,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.371Z",
+      "last_checked_at": "2026-12-31T11:44:55.354Z",
       "expired": false
     },
     {
@@ -89,7 +89,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "ok",
-      "last_checked_at": "2026-12-30T11:26:07.767Z",
+      "last_checked_at": "2026-12-31T11:44:55.543Z",
       "expired": false
     },
     {
@@ -104,7 +104,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.434Z",
+      "last_checked_at": "2026-12-31T11:44:55.344Z",
       "expired": false
     },
     {
@@ -119,7 +119,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.459Z",
+      "last_checked_at": "2026-12-31T11:44:55.360Z",
       "expired": false
     },
     {
@@ -134,7 +134,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.483Z",
+      "last_checked_at": "2026-12-31T11:44:55.382Z",
       "expired": false
     },
     {
@@ -149,7 +149,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.491Z",
+      "last_checked_at": "2026-12-31T11:44:55.376Z",
       "expired": false
     },
     {
@@ -164,7 +164,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.500Z",
+      "last_checked_at": "2026-12-31T11:44:55.381Z",
       "expired": false
     },
     {
@@ -179,7 +179,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.509Z",
+      "last_checked_at": "2026-12-31T11:44:55.539Z",
       "expired": false
     },
     {
@@ -194,7 +194,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.549Z",
+      "last_checked_at": "2026-12-31T11:44:55.388Z",
       "expired": false
     },
     {
@@ -209,7 +209,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.535Z",
+      "last_checked_at": "2026-12-31T11:44:55.395Z",
       "expired": false
     },
     {
@@ -224,7 +224,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.553Z",
+      "last_checked_at": "2026-12-31T11:44:55.409Z",
       "expired": false
     },
     {
@@ -239,7 +239,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.577Z",
+      "last_checked_at": "2026-12-31T11:44:55.420Z",
       "expired": false
     },
     {
@@ -254,7 +254,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "ok",
-      "last_checked_at": "2026-12-30T11:26:07.771Z",
+      "last_checked_at": "2026-12-31T11:44:55.748Z",
       "expired": false
     },
     {
@@ -269,7 +269,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.646Z",
+      "last_checked_at": "2026-12-31T11:44:55.536Z",
       "expired": false
     },
     {
@@ -284,7 +284,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "ok",
-      "last_checked_at": "2026-12-30T11:26:07.912Z",
+      "last_checked_at": "2026-12-31T11:44:55.861Z",
       "expired": false
     },
     {
@@ -299,7 +299,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.738Z",
+      "last_checked_at": "2026-12-31T11:44:55.557Z",
       "expired": false
     },
     {
@@ -314,7 +314,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.781Z",
+      "last_checked_at": "2026-12-31T11:44:55.559Z",
       "expired": false
     },
     {
@@ -329,7 +329,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "ok",
-      "last_checked_at": "2026-12-30T11:26:08.111Z",
+      "last_checked_at": "2026-12-31T11:44:55.827Z",
       "expired": false
     },
     {
@@ -344,7 +344,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "broken",
-      "last_checked_at": "2026-12-30T11:26:08.025Z",
+      "last_checked_at": "2026-12-31T11:44:55.782Z",
       "expired": false
     },
     {
@@ -359,7 +359,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:07.853Z",
+      "last_checked_at": "2026-12-31T11:44:55.764Z",
       "expired": false
     },
     {
@@ -374,7 +374,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "ok",
-      "last_checked_at": "2026-12-30T11:26:08.130Z",
+      "last_checked_at": "2026-12-31T11:44:55.962Z",
       "expired": false
     },
     {
@@ -389,7 +389,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "ok",
-      "last_checked_at": "2026-12-30T11:26:08.249Z",
+      "last_checked_at": "2026-12-31T11:44:55.922Z",
       "expired": false
     },
     {
@@ -404,7 +404,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "unknown",
-      "last_checked_at": "2026-12-30T11:26:08.156Z",
+      "last_checked_at": "2026-12-31T11:44:55.862Z",
       "expired": false
     },
     {
@@ -419,7 +419,7 @@
       "expires_at": null,
       "active": true,
       "link_status": "ok",
-      "last_checked_at": "2026-12-30T11:26:08.304Z",
+      "last_checked_at": "2026-12-31T11:44:55.971Z",
       "expired": false
     }
   ]
